@@ -1,0 +1,25 @@
+{
+  "cosmos": [
+    {
+      "id": 1,
+      "name": "Mars",
+      "details": "Known as the Red Planet, Mars has fascinated humans for centuries. It is home to the highest mountain in the solar system, Olympus Mons, and evidence suggests water once flowed on its surface."
+
+    },
+    {
+      "id": 2,
+      "name": "Venus",
+      "details": "Venus, our closest planetary neighbor, is shrouded in thick clouds of sulfuric acid, making it a hostile environment. Its surface temperatures are hot enough to melt lead."
+    },
+    {
+      "id": 3,
+      "name": "Orion Nebula",
+      "details": "Located in the constellation of Orion, the Orion Nebula is a vibrant nursery where new stars are born. It is one of the brightest nebulae visible to the naked eye in the night sky."
+    },
+    {
+      "id": 4,
+      "name": "Andromeda Galaxies",
+      "details": "The Andromeda Galaxy is the closest spiral galaxy to the Milky Way and is on a collision course with our galaxy in about 4.5 billion years. It contains trillions of stars and is the largest galaxy in our local group."
+    }
+  ]
+}
